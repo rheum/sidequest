@@ -1,0 +1,28 @@
+:root {
+  --purple: #4b3588;
+  --purple-deep: #352263;
+  --purple-soft: #ebe4ff;
+  --purple-pale: #f4f0ff;
+  --coral: #e95f4f;
+  --coral-soft: #ffe5df;
+  --gold: #f6bd4c;
+  --green: #16765a;
+  --green-soft: #dff4e9;
+  --danger: #b9343b;
+  --danger-soft: #fde7e8;
+  --ink: #231d31;
+  --ink-muted: #6f687a;
+  --canvas: #f7f3ea;
+  --surface: #fffdf8;
+  --surface-soft: #f0ece4;
+  --border: #ded8ce;
+  --focus: rgba(75, 53, 136, .22);
+  --shadow-sm: 0 8px 24px rgba(45, 31, 68, .08);
+  --shadow-md: 0 18px 48px rgba(45, 31, 68, .13);
+  --shadow-lg: 0 28px 80px rgba(35, 29, 49, .24);
+  color: var(--ink);
+  background: var(--canvas);
+  font-family: Inter, ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
